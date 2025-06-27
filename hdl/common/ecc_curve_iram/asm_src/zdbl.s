@@ -33,6 +33,7 @@
 # before writing them into XR1 & YR1, otherwise some coordinates might be
 # clobbered (actually, only one patch could be used here instead of two,
 # as the risk is only to clobber the Y-coordinate - but whatever)
+.dozdblL_dbg:
   NNMOV,p53  XR1              Xup
   NNMOV,p54  YR1              Yup
   NNMOV      Xup              XR1      # XR1 <- X of pt to be doubled
